@@ -1,6 +1,6 @@
 {
-  "name": "Scrim-s06j55b",
-  "description": "https://scrimba.com/fullstack-path-c0fullstack/~0xfg",
+  "name": "Scrim-s06j1nr",
+  "description": "https://scrimba.com/fullstack-path-c0fullstack/~06jd/s0cmrdp2lo/head",
   "scripts": {
     "start": "vite",
     "dev": "vite",
@@ -8,9 +8,10 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "react": "19.0.0-rc-a99d8e8d-20240916",
-    "react-dom": "19.0.0-rc-a99d8e8d-20240916",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
     "clsx": "2.1.1",
+    "react-confetti": "6.1.0",
     "vite": "latest"
   },
   "devDependencies": {
